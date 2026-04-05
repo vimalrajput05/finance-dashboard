@@ -6,7 +6,7 @@ A clean and interactive finance dashboard built with **React**, **Tailwind CSS**
 
 ## 🚀 Live Demo
 
-[View Live →](https://your-vercel-link.vercel.app)
+[View Live →](finance-dashboard-tau-henna.vercel.app)
 
 ---
 
@@ -69,7 +69,7 @@ src/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/finance-dashboard.git
+git clone https://github.com/vimalrajput05/finance-dashboard.git
 ```
 
 2. **Go to project folder**
@@ -125,4 +125,4 @@ Bhagwant Institute of Technology, Muzaffarnagar
 
 ## 📄 Note
 
-This project was built as part of a frontend internship assignment. All data used is mock/static — no backend or real financial data is involved.
+All data used is mock/static — no backend or real financial data is involved.
