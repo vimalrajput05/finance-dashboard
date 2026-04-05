@@ -5,9 +5,7 @@ A clean and interactive finance dashboard built with **React**, **Tailwind CSS**
 ---
 
 ## 🚀 Live Demo
-
-[View Live →](finance-dashboard-tau-henna.vercel.app)
-
+[View Live →](https://finance-dashboard-tau-henna.vercel.app/)
 ---
 
 ## ✨ Features
